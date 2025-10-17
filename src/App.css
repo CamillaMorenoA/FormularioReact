@@ -1,38 +1,84 @@
-.App {
-  text-align: center;
+body {
+  background: #3B4CCA;
+  font-family: "Arial", sans-serif;
+  margin: 0;
+  padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: #ffde00;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  color: #3B4CCA;
+  font-weight: 100;
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+  h1{
+    text-align: center;
+  }
+
+  img{
+      height: 130px;
+      width: 160px;
+      margin-left: 400px;
+      margin-top: -110px;
+      position: absolute;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+h1 {
+  color: #3B4CCA;
+  margin-bottom: 20px;
+}
+
+.formulario {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 10px;
+}
+
+input, select, textarea {
+  padding: 10px;
+  border: none;
+  font-size: 14px;
+  border-radius: 10px;
+}
+
+button {
+  background-color: #3B4CCA;;
   color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  background-color: #e64a19;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.mensagem {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.lista {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.lista ul {
+  list-style: none;
+  padding: 0;
+}
+
+.lista li {
+  background: #fff3e0;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
 }
